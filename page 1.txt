@@ -1,0 +1,12 @@
+<! doctype html>
+<head><title> FULL SCREEN SECTIONS </title>
+</head>
+<body>
+<img src = "C:\Users\admin\Pictures\Screenshots\Screenshot 2025-09-29 184137.png" alt = "image not found">
+<section id="my-fullscreen-section">
+  <h1>Fullscreen Section</h1>
+  <p>Click the button below to expand this content to fullscreen mode.</p>
+  <button id="fullscreen-btn">Toggle Fullscreen</button>
+</section>
+</body>
+</html>
